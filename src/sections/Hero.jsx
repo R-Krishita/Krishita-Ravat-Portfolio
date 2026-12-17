@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef} from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import anime from 'animejs';
@@ -7,7 +7,7 @@ import * as THREE from 'three';
 const Hero = () => {
   const nameRef = useRef(null);
   const canvasRef = useRef(null);
-  const [displayedName, setDisplayedName] = useState('');
+  // const [displayedName, setDisplayedName] = useState('');
   const fullName = 'Krishita Haresh Ravat';
 
   // Three.js scene setup
@@ -133,7 +133,7 @@ const Hero = () => {
     nameRef.current.innerHTML = '';
     
     // Create spans for each character
-    const chars = fullName.split('').map((char, index) => {
+    const chars = fullName.split('').map((char) => {
       const span = document.createElement('span');
       span.textContent = char === ' ' ? '\u00A0' : char;
       span.style.opacity = '0';
@@ -229,16 +229,16 @@ const Hero = () => {
             >
               Resume PDF
             </a>
-            <a
+            {/* <a
               href="/Krishita_Haresh_Ravat_Master_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-3 rounded-lg border border-cyan-400 text-cyan-300 font-semibold hover:bg-cyan-500/10 transition-colors"
             >
               Master Resume
-            </a>
+            </a> */}
             <a
-              href="https://drive.google.com/drive/folders/1LZDOiVgsaPUBydh3lO_DWwQxdMebvWHc"
+              href="https://drive.google.com/drive/folders/1hyz9TRPZb_xi7PUDS5HIBG0tKxeAsaSR"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-3 rounded-lg border border-slate-500 text-gray-200 font-semibold hover:bg-slate-700 transition-colors"
@@ -258,7 +258,7 @@ const Hero = () => {
           <div className="relative w-64 h-64 md:w-80 md:h-80">
             <div className="absolute inset-0 bg-cyan-500 rounded-full blur-3xl opacity-20 animate-pulse"></div>
             <div className="relative w-full h-full rounded-full border-4 border-slate-700 overflow-hidden bg-slate-800 flex items-center justify-center">
-               <img src="/assets/profile.jpg" alt="Krishita" className="w-full h-full object-cover" onError={(e) => {e.target.onerror=null; e.target.src='https://via.placeholder.com/300?text=KR';}} />
+               <img src="public\assets\profile.png" alt="Krishita" className="w-full h-full object-cover" onError={(e) => {e.target.onerror=null; e.target.src='https://via.placeholder.com/300?text=KR';}} />
             </div>
           </div>
         </motion.div>
