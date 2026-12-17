@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaGraduationCap, FaBriefcase, FaUsers } from 'react-icons/fa';
+import { FaGraduationCap } from 'react-icons/fa';
 
 const About = () => {
   const items = [
@@ -11,16 +11,16 @@ const About = () => {
       description: (
         <div className="flex flex-col gap-4 text-left mt-2">
             <div className="relative pl-4 border-l-2 border-cyan-500/30">
-                <h4 className="text-white font-bold text-lg">B.E. in Computer Engineering (Cybersecurity Honors)</h4>
-                <p className="text-cyan-400 font-medium">University of Mumbai</p>
+                <h4 className="text-white font-bold text-lg">B.Tech in Computer Engineering</h4>
+                <p className="text-cyan-400 font-medium">SAKEC, University of Mumbai</p>
                 <div className="flex justify-between items-center mt-1">
-                    <span className="text-xs text-gray-500">2022 - 2026 (Expected Graduation)</span>
-                    <span className="text-sm font-semibold text-white bg-slate-700 px-2 py-0.5 rounded">CGPA: 8.47</span>
+                    <span className="text-xs text-gray-500">2022 - 2026</span>
+                    <span className="text-sm font-semibold text-white bg-slate-700 px-2 py-0.5 rounded">CGPA: 8.56</span>
                 </div>
             </div>
             <div className="relative pl-4 border-l-2 border-purple-500/30">
-                <h4 className="text-white font-bold text-lg">Higher Secondary AISSCE (12th)</h4>
-                <p className="text-purple-400 font-medium">D.A.V. International School</p>
+                <h4 className="text-white font-bold text-lg">AISSCE</h4>
+                <p className="text-purple-400 font-medium">D.A.V. International School, Kharghar</p>
                 <div className="flex justify-between items-center mt-1">
                     <span className="text-xs text-gray-500">2021 - 2022</span>
                     <span className="text-sm font-semibold text-white bg-slate-700 px-2 py-0.5 rounded">87.2%</span>
@@ -51,9 +51,9 @@ const About = () => {
             viewport={{ once: true }}
             className="text-gray-300 max-w-3xl mx-auto text-lg leading-relaxed mb-12"
           >
-            As an AI & Full-Stack Engineer, I specialize in designing end-to-end data-driven solutions that transform complex information into real, usable outcomes. My work spans building predictive models, crafting insightful analytics, and developing full-stack applications that bring these models to life.<br />
-
-            I blend machine learning with modern web engineering to create scalable, reliable, and user-focused systems. Whether it’s training ML models, architecting APIs, or engineering seamless frontends, I love turning ideas into production-ready digital experiences.
+            I am a Machine Learning Engineer focused on applied deep learning and time-series ML. I build end-to-end predictive systems, from data preparation and model evaluation to APIs and usable applications.
+            <br /><br />
+            My work spans space-weather forecasting, satellite-based crop harvest prediction, and full-stack machine learning products.
           </motion.p>
         </motion.div>
 

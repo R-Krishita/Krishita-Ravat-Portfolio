@@ -188,7 +188,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 2.0 }}
             className="text-xl md:text-2xl text-gray-400 mb-6"
           >
-            Data Scientist Intern | Applied Machine Learning Engineer | Mern Stack Developer 
+            Machine Learning Engineer | Applied Deep Learning | Time-Series ML
           </motion.h3>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -196,7 +196,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 2.2 }}
             className="text-gray-300 max-w-lg mx-auto md:mx-0 mb-8 leading-relaxed"
           >
-            Committed to continuous learning and knowledge sharing, with a strong focus on excellence and organizational skills. <br />Growth Mindset | Proactive Learner.
+            I build applied machine learning systems for time-series forecasting, geospatial analysis, and real-world decision support.
           </motion.p>
           
           <motion.div 
@@ -213,6 +213,37 @@ const Hero = () => {
             </a>
             <a href="mailto:krishita1829.work@gmail.com" className="p-3 bg-slate-700 rounded-full hover:bg-cyan-500 hover:text-white transition-all duration-300 transform hover:scale-110">
               <FaEnvelope size={24} />
+            </a>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 2.6 }}
+            className="flex flex-wrap gap-3 justify-center md:justify-start mt-6"
+          >
+            <a
+              href="/Krishita_Haresh_Ravat_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-3 rounded-lg bg-cyan-500 text-slate-900 font-semibold hover:bg-cyan-400 transition-colors"
+            >
+              Resume PDF
+            </a>
+            <a
+              href="/Krishita_Haresh_Ravat_Master_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-3 rounded-lg border border-cyan-400 text-cyan-300 font-semibold hover:bg-cyan-500/10 transition-colors"
+            >
+              Master Resume
+            </a>
+            <a
+              href="https://drive.google.com/drive/folders/1LZDOiVgsaPUBydh3lO_DWwQxdMebvWHc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-3 rounded-lg border border-slate-500 text-gray-200 font-semibold hover:bg-slate-700 transition-colors"
+            >
+              Certificates
             </a>
           </motion.div>
         </div>

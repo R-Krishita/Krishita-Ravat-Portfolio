@@ -6,25 +6,37 @@ const Projects = () => {
   console.log("Projects component rendering...");
   const projects = [
     {
-      title: "Solar Flare Forecasting",
-      status: "Ongoing",
+      title: "Solar Flare Forecasting (Major Project)",
+      status: "Completed",
       category: "Machine Learning / Deep Learning",
-      tech: ["Python", "TensorFlow", "PyTorch"],
-      description: "Developed a multi-modal deep learning model using NASA SDO imagery and SHARP magnetic-field parameters to predict solar flare classes and intensity. Designed a hybrid CNN-GRU architecture with temporal attention, and conducted detailed evaluation using ROC curves, AUC, and confusion matrices to diagnose class-imbalance limitations.",
+      tech: ["Python", "PyTorch", "CT-GRU", "Time-Series", "SDO/HMI SHARP", "FastAPI", "React.js"],
+      description: "Built a physics-informed time-to-event model (Continuous-Time GRU with Log-Normal AFT loss) to predict ≥M-class flares within 24 hours from SDO/HMI SHARP vector magnetograms, using high-energy-density masking and 13 physical features. Achieved TSS 0.912, AUC-ROC 0.988, and F1 0.954 on 299 unseen active regions, outperforming GRU (TSS 0.893) and LSTM (0.743) baselines. Diagnosed approximately 0.50 X-class AUC in the Semester 7 CNN-GRU prototype due to class imbalance. Integrated the model into StellarSynth, a React/FastAPI space-weather platform.",
       links: {
         github: "https://github.com/R-Krishita", // Placeholder
         // demo: "#"    // Placeholder
       }
     },
     {
-      title: "Vyaas – AI-Powered Crop Advisory System",
+      title: "Vyaas – AI-Powered Crop Yield Prediction",
       status: "Ongoing",
       category: "Full-Stack / Machine Learning",
-      tech: ["MERN Stack", "Python"],
-      description: "Built an AI-driven agricultural advisory system with multi-service architecture that scores crop suitability, predicts yield and profit, and generates personalized farm recommendations using weather, soil, and market data. Implemented the Top-3 crop recommendation engine, market insights module, and an actionable advisory layer to help farmers improve crop decisions and profitability.",
+      tech: ["Python", "Random Forest", "FastAPI", "Model Evaluation"],
+      description: "Built and deployed a full-stack crop recommendation system using Random Forest with live Agmarknet market-price integration. Deployed on Vercel with modular ML APIs for scalable inference.",
       links: {
         github: "https://github.com/R-Krishita/VYAAS-MOBILE-APP", // Placeholder
         demo: "https://vyaas-mobile-app.vercel.app/"    // Placeholder
+      }
+    },
+    {
+      title: "Financial Literacy Assistant (Hackathon)",
+      status: "Completed",
+      category: "AI / Web Development",
+      tech: ["HTML5", "Vanilla CSS", "Firebase Auth Service", "GCP"],
+      description: "Developed and deployed an end-to-end AI assistant within a constrained hackathon window. Built a secure, accessible system aligned with dynamic problem requirements and production constraints. Achieved an 85.46% evaluation score (97.5% security, 98.75% accessibility).",
+      links: {},
+      documents: {
+        href: "https://drive.google.com/drive/folders/18AGcGhPc8S19OlWrLhqcgROOzwEsdaSq",
+        label: "Supporting documents"
       }
     },
     {
@@ -85,6 +97,18 @@ const Projects = () => {
                     <FaFolderOpen className="text-2xl text-cyan-400" />
                   </div>
                   <div className="flex gap-3">
+                    {project.documents && (
+                      <a
+                        href={project.documents.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-gray-400 hover:text-white transition-colors p-2 hover:bg-slate-700 rounded-lg"
+                        title={project.documents.label}
+                        aria-label={project.documents.label}
+                      >
+                        <FaExternalLinkAlt size={18} />
+                      </a>
+                    )}
                     {project.links.github && (
                       <a 
                         href={project.links.github} 

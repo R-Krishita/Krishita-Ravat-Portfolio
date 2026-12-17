@@ -36,6 +36,7 @@ const Skills = () => {
       title: "Programming Languages",
       skills: [
         { name: "Python", icon: <FaPython size={28} /> },
+        { name: "SQL", icon: null },
         { name: "C", icon: <SiC size={28} /> },
         { name: "PHP", icon: <FaPhp size={28} /> },
       ],
@@ -45,31 +46,50 @@ const Skills = () => {
       title: "Data Visualization",
       skills: [
         { name: "Tableau", icon: <SiTableau size={28} /> },
-        { name: "Power BI", icon: null }
-        // { name: "Power BI", icon: <SiPowerbi size={28} /> },
+        { name: "Power BI", icon: null },
+        { name: "Matplotlib", icon: null },
       ],
       gradient: "from-purple-500 to-pink-600",
     },
     {
       title: "Data Science & ML",
       skills: [
-        { name: "Machine Learning", icon: <SiScikitlearn size={28} /> },
-        { name: "Deep Learning", icon: <SiTensorflow size={28} /> },
+        { name: "Scikit-learn", icon: <SiScikitlearn size={28} /> },
+        { name: "PyTorch", icon: null },
+        { name: "TensorFlow", icon: <SiTensorflow size={28} /> },
+        { name: "Time-Series Prediction", icon: null },
+        { name: "Random Forest", icon: null },
+        { name: "LSTM / CT-GRU", icon: null },
+        { name: "Optuna", icon: null },
         { name: "Data Preprocessing", icon: null },
         { name: "Feature Engineering", icon: null },
         { name: "Model Evaluation", icon: null },
+        { name: "Class-Imbalance Handling", icon: null },
+        { name: "Cross-Validation", icon: null },
       ],
       gradient: "from-green-500 to-emerald-600",
     },
     {
       title: "Libraries & Frameworks",
       skills: [
-        { name: "Scipy", icon: <SiScipy size={28} /> },
+        { name: "SciPy", icon: <SiScipy size={28} /> },
         { name: "Pandas", icon: <SiPandas size={28} /> },
         { name: "NumPy", icon: <SiNumpy size={28} /> },
-        { name: "Matplotlib", icon: null },
+        { name: "Polars", icon: null },
+        { name: "Parquet", icon: null },
       ],
       gradient: "from-orange-500 to-red-600",
+    },
+    {
+      title: "Geospatial & Remote Sensing",
+      skills: [
+        { name: "Sentinel-1 / Sentinel-2", icon: null },
+        { name: "NDVI / SAR Time Series", icon: null },
+        { name: "Google Earth Engine", icon: null },
+        { name: "GeoTIFF Processing", icon: null },
+        { name: "Vegetation & SAR Indices", icon: null },
+      ],
+      gradient: "from-emerald-500 to-teal-600",
     },
     {
       title: "Databases",
@@ -92,6 +112,8 @@ const Skills = () => {
       skills: [
         { name: "React.js", icon: <FaReact size={28} /> },
         { name: "Node.js", icon: <FaNodeJs size={28} /> },
+        { name: "FastAPI", icon: null },
+        { name: "GCP", icon: null },
         { name: "Express.js", icon: <SiExpress size={28} /> },
         { name: "HTML5", icon: <FaHtml5 size={28} /> },
         { name: "CSS3", icon: <FaCss3Alt size={28} /> },

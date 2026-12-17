@@ -6,10 +6,10 @@ const Positions = () => {
   const positions = [
     {
       id: 1,
-      role: "General Secretary",
+      role: "President (previously Campus Ambassador)",
       organization: "SAKEC AICTE IDEALab",
-      duration: "May 2025 - Present",
-      description: "Oversee strategic planning and operational execution across a multidisciplinary 24-member team. Drive innovation by converting conceptual proposals into functional, product-oriented outcomes while maintaining coordination across technical and administrative verticals.",
+      duration: "May 2025 - May 2026",
+      description: "As Campus Ambassador, coordinated a 30-member student team and faculty team to execute the IDEALab inauguration, marking the club's official launch. Promoted to President and established the club's foundational governance, drafting rules and operational structure with a 25-member cross-functional team. Led 10 skilling programs, ideation workshops, and faculty development initiatives, earning formal recognition from IDEALab faculty and event attendees.",
       icon: <FaLightbulb size={24} className="text-yellow-400" />
     },
     {
@@ -34,6 +34,14 @@ const Positions = () => {
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Positions of Responsibility</h2>
           <div className="w-20 h-1 bg-cyan-500 mx-auto rounded-full"></div>
+          <a
+            href="https://drive.google.com/drive/folders/1k3MvUpPIitg4WyCVpEC_MV7NXgqXPiH4"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-5 text-cyan-400 hover:text-cyan-300 underline underline-offset-4"
+          >
+            View IDEALab and CSI supporting letters
+          </a>
         </motion.div>
 
         <div className="relative container mx-auto px-6 flex flex-col space-y-8">
