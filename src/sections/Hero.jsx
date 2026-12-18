@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import anime from 'animejs';
 import * as THREE from 'three';
+import profileImage from '../assets/profile.png';
 
 const Hero = () => {
   const nameRef = useRef(null);
@@ -258,7 +259,7 @@ const Hero = () => {
           <div className="relative w-64 h-64 md:w-80 md:h-80">
             <div className="absolute inset-0 bg-cyan-500 rounded-full blur-3xl opacity-20 animate-pulse"></div>
             <div className="relative w-full h-full rounded-full border-4 border-slate-700 overflow-hidden bg-slate-800 flex items-center justify-center">
-               <img src="public\assets\profile.png" alt="Krishita" className="w-full h-full object-cover" onError={(e) => {e.target.onerror=null; e.target.src='https://via.placeholder.com/300?text=KR';}} />
+               <img src={profileImage} alt="Krishita" className="w-full h-full object-cover" />
             </div>
           </div>
         </motion.div>
