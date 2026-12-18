@@ -189,7 +189,7 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 2.0 }}
             className="text-xl md:text-2xl text-gray-400 mb-6"
           >
-            Machine Learning Engineer | Applied Deep Learning | Time-Series ML
+            Machine Learning Engineer | Applied Deep Learning | Predictive Modelling
           </motion.h3>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
