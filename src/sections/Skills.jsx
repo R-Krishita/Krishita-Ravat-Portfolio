@@ -56,7 +56,6 @@ const Skills = () => {
       skills: [
         { name: "Scikit-learn", icon: <SiScikitlearn size={28} /> },
         { name: "PyTorch", icon: null },
-        { name: "TensorFlow", icon: <SiTensorflow size={28} /> },
         { name: "Time-Series Prediction", icon: null },
         { name: "Random Forest", icon: null },
         { name: "LSTM / CT-GRU", icon: null },
@@ -113,7 +112,6 @@ const Skills = () => {
         { name: "React.js", icon: <FaReact size={28} /> },
         { name: "Node.js", icon: <FaNodeJs size={28} /> },
         { name: "FastAPI", icon: null },
-        { name: "GCP", icon: null },
         { name: "Express.js", icon: <SiExpress size={28} /> },
         { name: "HTML5", icon: <FaHtml5 size={28} /> },
         { name: "CSS3", icon: <FaCss3Alt size={28} /> },
@@ -126,6 +124,21 @@ const Skills = () => {
       skills: [{ name: "Vercel", icon: <SiVercel size={28} /> }],
       gradient: "from-gray-600 to-slate-800",
     },
+  ];
+
+  const softSkills = [
+    "Leadership",
+    "Communication",
+    "Cross-functional collaboration",
+    "Initiative and ownership",
+    "Problem-solving",
+    "Analytical and critical thinking",
+    "Adaptability",
+    "Coordination and project organization",
+    "Working under pressure",
+    "Creativity and innovation",
+    "Time management",
+    "Decision-making",
   ];
 
   const scroll = (direction) => {
@@ -234,6 +247,36 @@ const Skills = () => {
         <p className="text-center text-gray-500 text-sm mt-4 md:hidden">
           ← Swipe to explore →
         </p>
+
+        <div className="mt-16">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            viewport={{ once: true }}
+            className="text-center mb-8"
+          >
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+              Soft Skills
+            </h3>
+            <div className="w-16 h-1 bg-cyan-500 mx-auto rounded-full"></div>
+          </motion.div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+            {softSkills.map((skill, index) => (
+              <motion.div
+                key={skill}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.3, delay: index * 0.04 }}
+                viewport={{ once: true }}
+                className="flex items-center justify-center min-h-16 rounded-xl border border-slate-700/70 bg-slate-900/60 px-4 py-3 text-center text-sm sm:text-base font-medium text-gray-300 transition-colors hover:border-cyan-500/60 hover:text-white"
+              >
+                {skill}
+              </motion.div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
